@@ -1,0 +1,14 @@
+[project]
+name = "text-image-vector-matching"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "open-clip-torch>=4.3.0",
+    "osxphotos>=0.78.3",
+    "pgvector>=0.5.1",
+    "pillow>=13.0.0",
+    "pillow-heif>=1.9.0",
+    "psycopg[binary]>=3.3.10",
+    "torch>=2.16.0",
+]

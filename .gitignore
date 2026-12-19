@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local database backups (contain your photo embeddings)
+backups/
+*.dump
+
+# Environment / secrets
+.env
+.env.*
+
+# macOS / editor junk
+.DS_Store
+.idea/
+.vscode/
