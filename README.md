@@ -53,7 +53,17 @@ uv run python -m src.ingest
 
 Ingest is incremental — re-running it skips photos that are already in Postgres and only embeds new ones. Videos are skipped. If you have iCloud "Optimize Mac Storage" enabled, it falls back to Apple Photos' local preview image when the original isn't on disk.
 
-### Search
+### Web UI (Streamlit)
+
+Start the local web interface:
+
+```bash
+uv run python -m streamlit run src/app.py
+```
+
+This opens `http://localhost:8501` in your browser. It keeps the OpenCLIP model loaded in memory so searches return immediately, shows results with dates and cosine scores, and lets you filter by year or index new photos from the sidebar.
+
+### Search (CLI)
 
 ```bash
 uv run python -m src.search "picture of a ring on a hand"
